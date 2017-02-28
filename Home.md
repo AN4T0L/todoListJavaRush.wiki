@@ -1,3 +1,3 @@
 Welcome to the todoListJavaRush wiki!
-бд mysql, таблица называется todos :)
-Общая для обеих задач. Таблица для crud - persons.
+бд mysql, общая для обеих задач, таблица называется todos :)
+Таблица для crud - persons.
